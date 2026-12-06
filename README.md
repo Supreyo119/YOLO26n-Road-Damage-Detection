@@ -6,7 +6,9 @@ Fine-tune Ultralytics YOLO26n to detect six types of road damage and hazards in 
 
 ![Three road images with potholes marked by blue class-0 bounding boxes](pothole-training-examples.jpg)
 
-These three examples are cropped from the archived training batches. The blue boxes and class ID `0` are dataset annotations.
+![Four additional road images with blue bounding boxes marking potholes](additional-pothole-examples.jpg)
+
+These seven examples are cropped from the archived training batches. The blue boxes and class ID `0` are dataset annotations.
 
 ### Speed-breaker predictions
 
