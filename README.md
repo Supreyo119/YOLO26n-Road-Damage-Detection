@@ -2,7 +2,15 @@
 
 Fine-tune Ultralytics YOLO26n to detect six types of road damage and hazards in images. The archived Kaggle run reached **88.57% mAP@0.50** and **63.94% mAP@0.50–0.95** on its validation split.
 
-![YOLO26n bounding-box predictions on a validation batch](val_batch0_pred.jpg)
+## Pothole examples
+
+![Three road images with potholes marked by blue class-0 bounding boxes](pothole-training-examples.jpg)
+
+These three examples are cropped from the archived training batches. The blue boxes and class ID `0` are dataset annotations.
+
+### Speed-breaker predictions
+
+![YOLO26n speed-breaker predictions on a validation batch](val_batch0_pred.jpg)
 
 ## Dataset and labels
 
